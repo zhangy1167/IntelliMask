@@ -1,0 +1,35 @@
+# Java
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.gz
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Trae
+.trae/
